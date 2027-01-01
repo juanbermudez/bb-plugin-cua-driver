@@ -1,5 +1,18 @@
 # Computer Use for bb
 
+> [!IMPORTANT]
+> This plugin is no longer maintained. It continues as
+> [Hands](https://github.com/neoromantic/bb-plugin-hands), which needs bb 0.40 and Cua Driver
+> 0.86 or newer.
+>
+> To switch, note your settings (`bb plugin config cua-driver` and `bb cua policy`) and run
+> `bb plugin remove cua-driver`, because removing a plugin deletes its settings. Then run
+> `bb plugin install hands@bb-community` and set them again. The setting names are the same, and
+> `bb cua` is now `bb hands`. If your Cua Driver is older, run `bb hands update --yes`.
+>
+> Some `cua_*` tools were replaced, mostly the browser ones. The
+> [changelog](https://github.com/neoromantic/bb-plugin-hands/blob/main/CHANGELOG.md) lists them.
+
 Computer use for [bb](https://getbb.app) agents, powered by
 [Cua Driver](https://cua.ai/docs) from Cua AI, Inc.
 
